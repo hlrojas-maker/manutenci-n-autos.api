@@ -405,6 +405,11 @@ def ip_cliente(request: Request) -> str:
 
 @app.middleware("http")
 async def proteccion(request: Request, call_next):
+    ruta = request.scope.get("path", "")
+    for prefijo in ("/api/index.py", "/api/index"):
+        if ruta == prefijo or ruta.startswith(prefijo + "/"):
+            request.scope["path"] = ruta[len(prefijo):] or "/"
+            break
     largo = request.headers.get("content-length")
     if largo and largo.isdigit() and int(largo) > MAX_BODY_BYTES:
         return error(413, f"El cuerpo supera el máximo de {MAX_BODY_BYTES} bytes.")
