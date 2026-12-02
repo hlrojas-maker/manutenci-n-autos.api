@@ -410,6 +410,12 @@ async def proteccion(request: Request, call_next):
         if ruta == prefijo or ruta.startswith(prefijo + "/"):
             request.scope["path"] = ruta[len(prefijo):] or "/"
             break
+    import urllib.parse as up
+    qs = up.parse_qsl(request.scope.get("query_string", b"").decode(), keep_blank_values=True)
+    ruta_real = next((v for k, v in qs if k == "__ruta"), None)
+    if ruta_real is not None:
+        request.scope["path"] = "/" + ruta_real.lstrip("/")
+        request.scope["query_string"] = up.urlencode([(k, v) for k, v in qs if k != "__ruta"]).encode()
     largo = request.headers.get("content-length")
     if largo and largo.isdigit() and int(largo) > MAX_BODY_BYTES:
         return error(413, f"El cuerpo supera el máximo de {MAX_BODY_BYTES} bytes.")
