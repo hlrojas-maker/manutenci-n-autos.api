@@ -8,14 +8,14 @@
 >
 > | Qué ver | URL |
 > |---|---|
-> | Presentación y lista de rutas | https://TU-PROYECTO.vercel.app/ |
-> | Los dos autos y su próxima mantención | https://TU-PROYECTO.vercel.app/autos |
-> | Plan del fabricante del Explorer | https://TU-PROYECTO.vercel.app/autos/explorer/plan |
-> | Plan del Mazda, costos de los próximos 20.000 km | https://TU-PROYECTO.vercel.app/autos/mazda3/plan?dentro_de_km=20000 |
-> | Listado de mantenciones | https://TU-PROYECTO.vercel.app/mantenciones |
-> | Una mantención | https://TU-PROYECTO.vercel.app/mantenciones/1 |
-> | Filtro por auto | https://TU-PROYECTO.vercel.app/mantenciones?auto=mazda3 |
-> | Historial de kilometraje | https://TU-PROYECTO.vercel.app/lecturas?auto=explorer |
+> | Presentación y lista de rutas | https://manutenci-n-autos-api.vercel.app/ |
+> | Los dos autos y su próxima mantención | https://manutenci-n-autos-api.vercel.app/autos |
+> | Plan del fabricante del Explorer | https://manutenci-n-autos-api.vercel.app/autos/explorer/plan |
+> | Plan del Mazda, costos de los próximos 20.000 km | https://manutenci-n-autos-api.vercel.app/autos/mazda3/plan?dentro_de_km=20000 |
+> | Listado de mantenciones | https://manutenci-n-autos-api.vercel.app/mantenciones |
+> | Una mantención | https://manutenci-n-autos-api.vercel.app/mantenciones/1 |
+> | Filtro por auto | https://manutenci-n-autos-api.vercel.app/mantenciones?auto=mazda3 |
+> | Historial de kilometraje | https://manutenci-n-autos-api.vercel.app/lecturas?auto=explorer |
 
 ---
 
