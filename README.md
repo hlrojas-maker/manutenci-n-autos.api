@@ -19,12 +19,11 @@
 
 ---
 
-## Integrantes
+## Integrante
 
-| Nombre completo | Sección |
+| Nombre completo |
 |---|---|
-| Héctor Luis Rojas Reyes | ______ |
-| __________________ | ______ |
+| Héctor Luis Rojas Reyes |
 
 Asignatura: Taller de Programación II · Docente: Guillermo Fuentes Jaque · Solemne 3
 
