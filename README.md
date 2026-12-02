@@ -2,7 +2,7 @@
 
 > ## 🔗 Cómo acceder a la API
 >
-> **URL base:** **[https://TU-PROYECTO.vercel.app](https://TU-PROYECTO.vercel.app)**
+> **URL base:** **[https://manutenci-n-autos-api.vercel.app/](https://manutenci-n-autos-api.vercel.app/)**
 > Publicada en **Vercel** (Python + FastAPI), con base de datos **PostgreSQL en Neon**.
 > No requiere instalar nada ni iniciar sesión: pegue estas URL en la barra de direcciones de cualquier navegador.
 >
