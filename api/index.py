@@ -2,10 +2,9 @@
 API REST de mantención y costos de mis dos autos
 Taller de Programación II - Solemne 3
 
-Problema: tengo dos autos (Ford Explorer 2014 y Mazda 3) y nunca sé qué
+tengo dos autos (Ford Explorer 2014 y Mazda 3 2018) y nunca sé qué
 mantención les toca según el kilometraje, cuánto me va a costar ni qué hice
-la última vez. Las pautas del fabricante están enterradas en manuales de
-600 páginas. Esta API guarda el kilometraje y las mantenciones realizadas, y
+la última vez. Esta API guarda el kilometraje y las mantenciones realizadas, y
 calcula qué toca, qué está vencido y cuánto cuesta lo que viene.
 """
 
